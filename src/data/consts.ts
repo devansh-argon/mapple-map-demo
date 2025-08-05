@@ -1,0 +1,1 @@
+export const MAPLE_MAP_KEY = import.meta.env.VITE_MAPPLS_MAP_KEY;

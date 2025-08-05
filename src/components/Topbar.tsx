@@ -1,0 +1,14 @@
+// src/components/TopBar.tsx
+import { AppBar, Toolbar, Typography } from '@mui/material';
+
+export default function TopBar() {
+  return (
+    <AppBar position="static" elevation={2}>
+      <Toolbar>
+        <Typography variant="h6" component="div">
+          My App
+        </Typography>
+      </Toolbar>
+    </AppBar>
+  );
+}
